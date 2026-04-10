@@ -1,0 +1,22 @@
+[
+  {
+    "id": "TADM_001",
+    "title": "Admin Dashboard",
+    "tags": ["admin", "overview"]
+  },
+  {
+    "id": "TADM_002",
+    "title": "Admin Queue",
+    "tags": ["admin", "operations"]
+  },
+  {
+    "id": "TADM_003",
+    "title": "Admin Support",
+    "tags": ["admin", "support"]
+  },
+  {
+    "id": "TADM_004",
+    "title": "Admin Login",
+    "tags": ["auth"]
+  }
+]

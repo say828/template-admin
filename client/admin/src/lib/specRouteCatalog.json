@@ -1,0 +1,30 @@
+[
+  {
+    "id": "TADM_001",
+    "route": "/",
+    "binding": "direct",
+    "notes": ["Primary admin dashboard surface."],
+    "tags": ["shell"]
+  },
+  {
+    "id": "TADM_002",
+    "route": "/queue",
+    "binding": "direct",
+    "notes": ["Admin operations queue view."],
+    "tags": ["queue"]
+  },
+  {
+    "id": "TADM_003",
+    "route": "/support",
+    "binding": "direct",
+    "notes": ["Support workflow and response workspace."],
+    "tags": ["support"]
+  },
+  {
+    "id": "TADM_004",
+    "route": "/login",
+    "binding": "direct",
+    "notes": ["Public admin authentication route."],
+    "tags": ["public"]
+  }
+]
